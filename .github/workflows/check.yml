@@ -1,0 +1,27 @@
+name: Check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    env:
+      SKALD: 0.2.1
+    steps:
+      - uses: actions/checkout@v7
+      - name: Get the engine
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "https://github.com/skaldengine/skald/releases/download/v$SKALD/skald-$SKALD-windows-x86_64.zip"
+          7z x -y -oskald "skald-$SKALD-windows-x86_64.zip" > /dev/null
+          cygpath -w "$(dirname "$(find "$PWD/skald" -name skald.exe | head -1)")" >> "$GITHUB_PATH"
+      - name: Get models, textures and sounds
+        run: python art/assets.py
+      - name: Is every file valid?
+        run: skald check --all
+      - name: Do the bots get through?
+        run: skald test
