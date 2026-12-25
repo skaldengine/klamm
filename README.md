@@ -14,10 +14,8 @@ Klamm is a small action game made with the engine [Skald](https://github.com/ska
 
 All pictures are taken from the running game.
 
-> [!IMPORTANT]
-> **You cannot play Klamm from this repository yet.** Its models, textures, sounds and motions are too large for Git, 7.2 GB (5.8 GB as archives), and they are not published yet. Here are all texts of the game, its scripts and the programs that made its models. Without the large files `skald play` stops and names the first one that is missing.
->
-> To play something today, take [Winterwacht](https://github.com/skaldengine/winterwacht), or make a game of your own with `skald new`.
+> [!NOTE]
+> Models, textures, sounds and motions are too large for Git. `python art/assets.py` downloads them, 5.8 GB, and unpacks them, 7.2 GB. How that goes is under [Play it](#play-it).
 
 ## Read it
 
@@ -34,10 +32,10 @@ All pictures are taken from the running game.
 
 File names and comments are German. The [table of German words](https://github.com/skaldengine/skald/blob/main/docs/en/getting-started.md#german-words-you-will-meet) helps.
 
-## Play it, once the files are there
+## Play it
 
 1. Get [Skald 0.2.1](https://github.com/skaldengine/skald/releases/tag/v0.2.1), unpack it and add its folder to your `PATH`. Skald is an early alpha for Windows and needs a graphics card with mesh shaders and ray tracing: GeForce RTX 20, Radeon RX 6000, Intel Arc A or newer. So far it has only been tried on an Intel Arc A750. `skald doctor` says whether your computer can run it.
-2. Clone this repository and fetch the large files with Python 3.11 or newer. The script says so as long as they are not published:
+2. Clone this repository and fetch the large files with Python 3.11 or newer. You need about 14 GB of free space for that. When the script is done, you can delete `dist/assets/`, and 5.8 GB are free again. If the download stops, start the script again, it continues:
 
    ```sh
    git clone https://github.com/skaldengine/klamm
@@ -91,7 +89,7 @@ The programs in `art/` made most of them. They need Python 3.11 or newer with `n
 | `art/geschichte.py`, `art/bewegung.py`, `art/posen/` | Small things of the story, animations of the fight |
 | `art/aufnahmen/` | Recipes for the recorded motions, for `skald import` |
 
-They do not make everything. The capes need Blender. The hermit and the wolves come from the test scenes of the [engine](https://github.com/skaldengine/skald), the sword, the raven and the raw model of the dragon from [Weltenflug](https://github.com/skaldengine/weltenflug), and sounds and music are recordings. For those you need the finished files.
+They do not make everything. The capes need Blender. The hermit and the wolves come from the test scenes of the [engine](https://github.com/skaldengine/skald), the sword and the wanderer from [Winterwacht](https://github.com/skaldengine/winterwacht), the raven and the raw model of the dragon from [Weltenflug](https://github.com/skaldengine/weltenflug), and sounds and music are recordings. For those you need the finished files.
 
 ## Sources and licences
 
@@ -106,5 +104,7 @@ The code, the texts and everything the programs compute are under the [Apache Li
 | Recorded motions | 100STYLE, Touché, ACCAD, Universal Animation Library | CC BY 4.0, CC BY 3.0, CC0 |
 | Shape of the hermit's head | [ICT-FaceKit](https://github.com/USC-ICT/ICT-FaceKit) | MIT |
 | Font Cinzel | [The Cinzel Project Authors](https://github.com/NDISCOVER/Cinzel) | SIL Open Font License 1.1 |
+
+The raw model of the dragon was made with the help of Claude, an AI model by Anthropic, for this project.
 
 Whoever passes on the game with its sounds has to pass on `lizenzen/` as well.

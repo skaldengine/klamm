@@ -1,8 +1,7 @@
-# These archives are not published yet, see README.md
 url = "https://github.com/skaldengine/klamm/releases/download/assets-1/"
 
 [archives]
-"klamm-assets-1of4.zip" = "0bd883459ab92011af43d5f2e577d6f0fae3e24dda7c82686e74d048de1ba88c"
+"klamm-assets-1of4.zip" = "6549ecaca8650ca8b4f2f4544bdd876dc362db58d703e7e55d8c599ad61983ad"
 "klamm-assets-2of4.zip" = "cd83be43c8574c479ed16459d5341bd4c02db3c6f711dc122a8f3e69507aea24"
 "klamm-assets-3of4.zip" = "6881fd9473cbcfb8e90867eafcf9349f755852c65886ac5995c58c8a00562fd7"
 "klamm-assets-4of4.zip" = "2617b981b0f3d5aeb0545f6d74deb54b60227df567c9c66da8d826af0d2bc41b"
