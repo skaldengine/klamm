@@ -11,7 +11,7 @@ def relief(x, z, _b={}):
     """Weiches Relief für das Netz, Höhe 0…1"""
     if not _b:
         for n in ("ring", "siegel"):
-            _b[n] = np.load(TEX + f"../../../cache/{n}_relief.npy")
+            _b[n] = np.load(TEX + f"../cache/{n}_relief.npy")
     r = np.hypot(x, z)
     if r.max() < 3.3:
         b = _b["siegel"]
