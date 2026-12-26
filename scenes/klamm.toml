@@ -64,7 +64,7 @@ fade = 4
 name = "boden"
 model = "klamm"
 [[object]]
-name = "held"
+name = "hero"
 character = "held"
 pos = [-13.4, 0, 69]
 ground = true

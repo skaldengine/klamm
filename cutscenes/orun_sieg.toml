@@ -24,4 +24,4 @@ look_to = "drachenblick"
 fov = 50
 fov_to = 60
 event = "vergehen"
-anim = [{ who = "held", clip = "senken", fade = 0.4, hold = true }]
+anim = [{ who = "hero", clip = "senken", fade = 0.4, hold = true }]

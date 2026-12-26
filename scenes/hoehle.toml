@@ -43,7 +43,7 @@ target = [0, 6.5, -10]
 fov = 52
 
 [[object]]
-name = "held"
+name = "hero"
 character = "held"
 pos = [0, 0, 19]
 rot = [0, 0, 0]

@@ -1,6 +1,6 @@
 -- Der ganze Kampf von Titel bis Sieg, Teile in ablauf/. Eine Szene ruft nur dies auf:
 --   local ablauf = require("ablauf")
---   function start() ablauf.start{ held = "held", orun = "orun", titel = true } end
+--   function start() ablauf.start{ held = "hero", orun = "orun", titel = true } end
 --   function tick(dt) ablauf.tick(dt) end      function draw() ablauf.draw() end
 -- Wahlfrei: titel = false (gleich am Eingang), eingang = v3(0, 0, 19), eingang_yaw = 0, sieg = function() … end (nach
 -- der letzten Szene)
@@ -22,7 +22,7 @@ function M.start(o)
     M.O = o or {}
     M.O.eingang = M.O.eingang or v3(0, 0, 19)
     M.O.eingang_yaw = M.O.eingang_yaw or 0
-    h = held.neu(world:find(M.O.held or "held"))
+    h = held.neu(world:find(M.O.held or "hero"))
     b = orun.neu(world:find(M.O.orun or "orun"), h, nil)
     M.h, M.b = h, b
     haken()

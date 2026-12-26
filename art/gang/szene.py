@@ -32,9 +32,9 @@ def szene():
             for f in sorted(glob.glob(M + f"gang_{t}_*.skraw") + glob.glob(M + f"gang_zeichen_{t}.skraw")):
                 tag = "gangwasser" if "wasser" in f else "gang"
                 k = dict(model=os.path.basename(f)[:-6], pos=np.zeros(3), tags=[tag])
-                tab("entity", k | ({"rt": False} if "zeichen" in f else {}))
+                tab("object", k | ({"rt": False} if "zeichen" in f else {}))
             tab(
-                "entity",
+                "object",
                 dict(
                     model=f"gang_huelle_{t}",
                     pos=np.zeros(3),
@@ -45,9 +45,9 @@ def szene():
             )
         n = 0
         for s, kopf, k in L:
-            r = RAND if kopf in ("light", "mist") or "model" not in k else 0
+            r = RAND if "model" not in k else 0
             if ab - r <= s < bis + r:
                 tab(kopf, k)
-                n += "light" in k or kopf == "light"
+                n += any(a.split(".")[0] == "light" for a in k)
         szenen.schreibe(SPIEL, name, KOPF + "\n".join(T), teil="gang")
         print("Szene", name, len(T), "Einträge im Gang,", n, "Lichter", flush=True)

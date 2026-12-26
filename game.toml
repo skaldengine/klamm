@@ -1,5 +1,5 @@
 format = 2
-engine = "nightly"
+engine = "0.3.0"
 title = "Die Klamm"
 start = "klamm"
 height = "klamm.hgt"
@@ -9,7 +9,7 @@ language = "de"
 languages = ["de", "en"]
 
 [save]
-version = 1
+version = 2
 autos = 2
 
 [build]
