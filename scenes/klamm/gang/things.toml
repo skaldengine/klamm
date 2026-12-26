@@ -1,11 +1,11 @@
-[[entity]]
+[[object]]
 model = "wooden_lantern_01"
 pos = [-13.635, 0.441, -49.206]
 rot = [40, 0, 0]
 scale = 1.25
 glow = 1
 
-[[entity]]
+[[object]]
 model = "gang_fahnen"
 pos = [-13.857, 3.031, -48.367]
 rot = [10.385, 0, 2.872]
@@ -13,7 +13,7 @@ scale = 1.025
 wind = true
 rt = false
 
-[[entity]]
+[[object]]
 pos = [-10.7, 0.3, -44.05]
 light = { pos = [0, 0, 0], color = [0.62, 0.86, 1], power = 60, radius = 0.03, range = 18, flicker = 0 }
 tags = ["wellenlicht"]

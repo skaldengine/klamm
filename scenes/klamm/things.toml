@@ -1,4 +1,4 @@
-[[entity]]
+[[object]]
 model = "schale"
 pos = [-5.6, 0.16, -31.4]
 rot = [210, 0, 0]
@@ -7,7 +7,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 2.0, power = 24 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 model = "schale"
 pos = [3.3, 0.16, -31.1]
 rot = [117, 0, 0]
@@ -16,7 +16,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 2.0, power = 24 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 model = "wooden_lantern_01"
 pos = [-11.98, 1.215, -26.764]
 rot = [202.228, 0, 0]
@@ -24,7 +24,7 @@ scale = 1.250
 glow = 1
 light = { pos = [0, 0.22, 0], color = [1.0, 0.50, 0.17], power = 2.4, radius = 0.06, range = 9, flicker = 0.3 }
 
-[[entity]]
+[[object]]
 model = "wooden_lantern_01"
 pos = [-14.5, 0.775, -37.802]
 rot = [4.1, 0, 0]

@@ -60,24 +60,24 @@ pos = [-18, 4, -80]
 size = [50, 24, 62]
 fade = 4
 
-[[entity]]
+[[object]]
 name = "boden"
 model = "klamm"
-[[entity]]
+[[object]]
 name = "held"
 character = "held"
 pos = [-13.4, 0, 69]
 ground = true
 glow = 1.0
-[[entity]]
+[[object]]
 name = "pfad"
 model = "pfad"
-[[entity]]
+[[object]]
 name = "gipfel"
 model = "gipfel"
 rt = false
 
-[[entity]]
+[[object]]
 model = "gothic_statue"
 pos = [-0.6, -0.55, -36]
 rot = [180, 0, 0]

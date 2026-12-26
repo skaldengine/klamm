@@ -23,7 +23,7 @@ function M.steinschlag(n, ziel)
             pos = von,
             rot = { rand(0, 360), rand(0, 360), 0 },
             scale = g * 0.8,
-            mass = 400 * g,
+            body = { mass = 400 * g },
             collider = { shape = "sphere", size = { 0.55 * g } },
             tags = { "steinschlag" },
         })

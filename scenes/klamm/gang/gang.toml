@@ -1,4 +1,4 @@
-[[entity]]
+[[object]]
 model = "gang_zeichen_naht"
 pos = [-7, -1, -170.75]
 tags = ["gang"]

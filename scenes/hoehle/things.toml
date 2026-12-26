@@ -1,4 +1,4 @@
-[[entity]]
+[[object]]
 pos = [0, 9.5, -44]
 light = { pos = [0, 0, 0], color = [0.25, 1, 0.62], power = 46, radius = 1.2, range = 26, flicker = 0 }
 tags = ["jadelicht"]
