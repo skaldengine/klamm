@@ -23,16 +23,16 @@ class Liste:
         rot = [float(yaw) % 360, float(nick), float(roll)]
         name = {"name": k.pop("name")} if "name" in k else {}
         self.L.append(
-            (float(s), "entity", dict(**name, model=model, pos=np.asarray(pos, float), rot=rot, scale=groesse, **k))
+            (float(s), "object", dict(**name, model=model, pos=np.asarray(pos, float), rot=rot, scale=groesse, **k))
         )
 
     def licht(self, s, pos, farbe, power, radius=0.15, weit=9, flacker=0.0, tag=None):
         k = dict(color=farbe, power=float(power), radius=float(radius), range=float(weit), flicker=float(flacker))
         pos = np.asarray(pos, float)
         if tag:
-            self.L.append((float(s), "entity", dict(pos=pos, light=dict(pos=[0, 0, 0], **k), tags=[tag])))
+            self.L.append((float(s), "object", dict(pos=pos, light=dict(pos=[0, 0, 0], **k), tags=[tag])))
         else:
-            self.L.append((float(s), "light", dict(pos=pos, **k)))
+            self.L.append((float(s), "object", dict(pos=pos, **{f"light.{a}": b for a, b in k.items()})))
 
     def dunst(self, s, pos, groesse, dichte, auf=0.05):
         self.L.append((float(s), "mist", dict(pos=np.asarray(pos, float), size=groesse, density=dichte, rise=auf)))

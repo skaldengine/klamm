@@ -1,5 +1,5 @@
 # What the players of `skald playtest` know about this game. All keys: skald docs playtest
-hero = "held"
+hero = "hero"
 enemies = ["orun"]
 reach = 2.6
 won = "local P = hoehle and hoehle(); return P and require('ablauf').phase == 'frei'"

@@ -80,19 +80,19 @@ pos = [-18, 4, -80]
 size = [50, 24, 62]
 fade = 4
 
-[[entity]]
+[[object]]
 name = "boden"
 model = "klamm"
-[[entity]]
-name = "held"
+[[object]]
+name = "hero"
 character = "held"
 pos = [-13.4, 0, 69]
 ground = true
 glow = 1.0
-[[entity]]
+[[object]]
 name = "pfad"
 model = "pfad"
-[[entity]]
+[[object]]
 name = "gipfel"
 model = "gipfel"
 rt = false
@@ -146,7 +146,7 @@ class Buch:
             if abs(pos[0]) < 34 and -72 < pos[2] < 96:
                 k = dict(k, collider='{ shape = "mesh" }')
         self.T.append(
-            '[[entity]]\nmodel = "%s"\npos = %s\nrot = %s\nscale = %.3f\n'
+            '[[object]]\nmodel = "%s"\npos = %s\nrot = %s\nscale = %.3f\n'
             % (model, f([float(a) for a in pos]), f([float(yaw) % 360, float(nick), float(roll)]), scale)
             + "".join(f"{a} = {b}\n" for a, b in k.items())
         )

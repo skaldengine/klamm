@@ -16,7 +16,7 @@ function start()
     if not herueber then world.fade = 0 end
     local tor = store.klamm and store.klamm.tor or (store.kampf and store.kampf.gesehen)
     held.WERTE.tempo.laufen = O.tempo
-    s = strecke.neu("werte/stollen", world:find("held"), { von = gang.T.mass.hoehle + gang.T.zurueck, rand = 0.3 })
+    s = strecke.neu("werte/stollen", world:find("hero"), { von = gang.T.mass.hoehle + gang.T.zurueck, rand = 0.3 })
     P.gesehen = tor
     P.s = s
     P.opt.ankunft = herueber
@@ -25,7 +25,7 @@ function start()
     else
         P.opt.eingang, P.opt.eingang_yaw = s:ort(O.anfang), yaw_to(s:ort(O.anfang), s:ort(O.anfang + 4))
     end
-    P.opt.held, P.opt.orun, P.opt.titel, P.opt.sieg = "held", "orun", false, function() go(schluss.start) end
+    P.opt.held, P.opt.orun, P.opt.titel, P.opt.sieg = "hero", "orun", false, function() go(schluss.start) end
     ort.start()
     if not tor then ort.dunkel() end
     ort.puls(0.2, 0.4)

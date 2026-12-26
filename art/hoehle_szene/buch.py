@@ -94,14 +94,14 @@ pos = [0, 4.9, 29]
 target = [0, 6.5, -10]
 fov = 52
 
-[[entity]]
-name = "held"
+[[object]]
+name = "hero"
 character = "held"
 pos = [0, 0, 19]
 rot = [0, 0, 0]
 glow = 1.0
 
-[[entity]]
+[[object]]
 name = "orun"
 character = "orun"
 pos = [0, 0, -9]
@@ -126,7 +126,7 @@ class Buch:
         if "light" in k or "fire" in k:
             self.lichter += 1
         self.tab(
-            "entity",
+            "object",
             **name,
             model=model,
             pos=[float(a) for a in pos],
@@ -139,21 +139,21 @@ class Buch:
         self.lichter += 1
         k = dict(color=farbe, power=float(power), radius=float(radius), range=float(weit), flicker=float(flacker))
         pos = [float(a) for a in pos]
-        # Tageslicht liegt fest, Lampen und Jade sind Entitäten, damit Skripte sie dimmen können
+        # Tageslicht liegt fest, Lampen und Jade haben Tags, damit Skripte sie dimmen können
         if farbe in (WARM, JADE):
             self.tab(
-                "entity",
+                "object",
                 pos=pos,
                 light=dict(pos=[0, 0, 0], **k),
                 tags=["lampenlicht" if farbe is WARM else "jadelicht"],
             )
         else:
-            self.tab("light", pos=pos, **k)
+            self.tab("object", pos=pos, **{f"light.{a}": b for a, b in k.items()})
 
     def huelle(self, form, size, pos, yaw=0.0, nick=0.0, roll=0.0):
         rot, form = [float(yaw), float(nick), float(roll)], dict(shape=form, size=[float(a) for a in size])
         self.T.append(
-            f"[[entity]]\npos = {wert([float(a) for a in pos])}\nrot = {wert(rot)}\ncollider = {wert(form)}\n"
+            f"[[object]]\npos = {wert([float(a) for a in pos])}\nrot = {wert(rot)}\ncollider = {wert(form)}\n"
             'tags = ["huelle"]\n'
         )
 

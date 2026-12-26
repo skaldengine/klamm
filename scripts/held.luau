@@ -1,5 +1,5 @@
 -- Der Held in den Händen des Spielers. Alle Zahlen in werte/held.toml, alle Bewegungen in anims/held.toml.
---   local held = require("held"); local h = held.neu(world:find("held")); function tick(dt) h:lenken(dt, ziel) end
+--   local held = require("held"); local h = held.neu(world:find("hero")); function tick(dt) h:lenken(dt, ziel) end
 -- ziel ist der anvisierte Gegner (Kämpfer aus kern) oder nil. h.gesperrt = true nimmt dem Spieler die Steuerung.
 -- Die Teile liegen im Ordner held/.
 local kern = require("kern")
