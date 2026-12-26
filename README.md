@@ -30,11 +30,11 @@ All pictures are taken from the running game.
 | [`bots/`](bots) | Bots that play the game: `ganz` from the title to the credits, `rudel` past the wolves |
 | [`texts/`](texts), [`ui.toml`](ui.toml) | Two languages and the look of the interface |
 
-File names and comments are German. The [table of German words](https://github.com/skaldengine/skald/blob/main/docs/en/getting-started.md#german-words-you-will-meet) helps.
+File names, the names in scripts and the comments are German. What belongs to the engine is English.
 
 ## Play it
 
-1. Get [Skald 0.2.1](https://github.com/skaldengine/skald/releases/tag/v0.2.1), unpack it and add its folder to your `PATH`. Skald is an early alpha for Windows and needs a graphics card with mesh shaders and ray tracing: GeForce RTX 20, Radeon RX 6000, Intel Arc A or newer. So far it has only been tried on an Intel Arc A750. `skald doctor` says whether your computer can run it.
+1. Get [Skald 0.3.0](https://github.com/skaldengine/skald/releases/tag/v0.3.0), unpack it and add its folder to your `PATH`. Skald is an early alpha for Windows and needs a graphics card with mesh shaders and ray tracing: GeForce RTX 20, Radeon RX 6000, Intel Arc A or newer. So far it has only been tried on an Intel Arc A750. `skald doctor` says whether your computer can run it.
 2. Clone this repository and fetch the large files with Python 3.11 or newer. You need about 14 GB of free space for that. When the script is done, you can delete `dist/assets/`, and 5.8 GB are free again. If the download stops, start the script again, it continues:
 
    ```sh
