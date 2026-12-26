@@ -1,5 +1,5 @@
 # Das Wolfsrudel am Hang. Verhalten in scripts/klamm/rudel.luau, Zahlen in werte/rudel.toml
-[[entity]]
+[[object]]
 name = "wolf1"
 character = "wolf"
 tags = ["wolf"]
@@ -7,7 +7,7 @@ pos = [-8.1, 0, 6.8]
 rot = [-75, 0, 0]
 scale = 1.12
 ground = true
-[[entity]]
+[[object]]
 name = "wolf2"
 character = "wolf"
 tags = ["wolf"]
@@ -15,7 +15,7 @@ pos = [-8.0, 0, 3.4]
 rot = [-120, 0, 0]
 scale = 1.0
 ground = true
-[[entity]]
+[[object]]
 name = "wolf3"
 character = "wolf"
 tags = ["wolf"]

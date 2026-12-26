@@ -23,8 +23,9 @@ def backe(name, t, ziel, sb, sh):
     grob = lambda f: zoom(f, (h / f.shape[0], b / f.shape[1]), order=1, grid_mode=True, mode="nearest")[:h, :b].astype(
         "f4"
     )
+    os.makedirs(ROOT + "/cache", exist_ok=True)
     np.save(
-        TEX + f"../../../cache/{name}_relief.npy",
+        TEX + f"../cache/{name}_relief.npy",
         gaussian_filter(t.H, 0.05 * t.k, mode="nearest" if not rund else ("nearest", "wrap"))[::4, ::4].astype("f4"),
     )
 

@@ -7,7 +7,7 @@ gestures = []
 pace = 13
 [Wanderer]
 name = "Wanderer"
-entity = "held"
+entity = "hero"
 player = true
 color = [0.80, 0.83, 0.82, 1]
 gestures = []

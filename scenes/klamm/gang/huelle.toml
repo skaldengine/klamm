@@ -1,11 +1,11 @@
-[[entity]]
+[[object]]
 model = "gang_huelle_vorn"
 pos = [-7, -1, -170.75]
 visible = false
 collider = { shape = "mesh" }
 tags = ["huelle"]
 
-[[entity]]
+[[object]]
 model = "gang_huelle_naht"
 pos = [-7, -1, -170.75]
 visible = false

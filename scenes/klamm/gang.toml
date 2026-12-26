@@ -1,13 +1,13 @@
 # Gang zwischen Schlucht und Tempel, von art/gang.py erzeugt: python art/gang.py szene
 
-[[entity]]
+[[object]]
 name = "wassernetz"
 model = "gang_wassernetz"
 pos = [-10.7, 0.3, -44.05]
 rot = [0, 0, 0]
 scale = 0.8
 
-[[entity]]
+[[object]]
 name = "kristall_s1"
 model = "hoehle_kristall2"
 pos = [-27.514, 0.686, -73.796]

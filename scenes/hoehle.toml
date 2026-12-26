@@ -42,34 +42,34 @@ pos = [0, 4.9, 29]
 target = [0, 6.5, -10]
 fov = 52
 
-[[entity]]
-name = "held"
+[[object]]
+name = "hero"
 character = "held"
 pos = [0, 0, 19]
 rot = [0, 0, 0]
 glow = 1.0
 
-[[entity]]
+[[object]]
 name = "orun"
 character = "orun"
 pos = [0, 0, -9]
 rot = [180, 0, 0]
 
-[[entity]]
+[[object]]
 name = "treppe"
 model = "hoehle_treppe"
 pos = [0, 0, 0]
 rot = [0, 0, 0]
 scale = 1
 
-[[entity]]
+[[object]]
 name = "mantel"
 model = "hoehle_mantel"
 pos = [0, 0, 0]
 rot = [0, 0, 0]
 scale = 1
 
-[[entity]]
+[[object]]
 name = "himmel"
 model = "hoehle_himmel"
 pos = [33.074, 67.55, -20.667]
@@ -78,21 +78,21 @@ scale = 44
 rt = false
 glow = 1
 
-[[entity]]
+[[object]]
 name = "tor"
 model = "hoehle_tor"
 pos = [0, 3, 27.4]
 rot = [180, 0, 0]
 scale = 1
 
-[[entity]]
+[[object]]
 name = "thron"
 model = "hoehle_thron"
 pos = [0, 1, -39]
 rot = [180, 0, 0]
 scale = 1
 
-[[entity]]
+[[object]]
 name = "feuer1"
 model = "schale"
 pos = [7.891, 1.18, 17.723]
@@ -103,7 +103,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer2"
 model = "schale"
 pos = [-7.891, 1.18, 17.723]
@@ -114,7 +114,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer3"
 model = "schale"
 pos = [17.723, 1.18, 7.891]
@@ -125,7 +125,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer4"
 model = "schale"
 pos = [-17.723, 1.18, 7.891]
@@ -136,7 +136,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer5"
 model = "schale"
 pos = [18.23, 1.18, -6.635]
@@ -147,7 +147,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer6"
 model = "schale"
 pos = [-18.23, 1.18, -6.635]
@@ -158,7 +158,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer7"
 model = "schale"
 pos = [9.108, 1.18, -17.129]
@@ -169,7 +169,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer8"
 model = "schale"
 pos = [-9.108, 1.18, -17.129]
@@ -180,7 +180,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.9, power = 22 }
 effect = { name = "brazier", pos = [0, 1.25, 0] }
 
-[[entity]]
+[[object]]
 name = "feuer_thron1"
 model = "schale"
 pos = [-6.6, 2.3, -31.2]
@@ -191,7 +191,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 2.1, power = 30 }
 effect = { name = "brazier", pos = [0, 1.25, 0], scale = 1.1 }
 
-[[entity]]
+[[object]]
 name = "feuer_thron2"
 model = "schale"
 pos = [6.6, 2.3, -31.2]
@@ -202,7 +202,7 @@ glow = 1
 fire = { pos = [0, 1.2, 0], scale = 2.1, power = 30 }
 effect = { name = "brazier", pos = [0, 1.25, 0], scale = 1.1 }
 
-[[entity]]
+[[object]]
 name = "schaedel"
 model = "hoehle_schaedel"
 pos = [-0, 19.6, -38.5]
@@ -210,14 +210,14 @@ rot = [176, -13, 4]
 scale = 1.75
 tags = ["gerippe"]
 
-[[entity]]
+[[object]]
 name = "kopf_gefallen"
 model = "hoehle_kopf_gefallen"
 pos = [-16.4, 0.95, -18.2]
 rot = [212.974, 18, 52]
 scale = 3.1
 
-[[entity]]
+[[object]]
 name = "kristall1"
 model = "hoehle_kristall2"
 pos = [-29.661, -0.324, 6.543]
@@ -227,7 +227,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall2"
 model = "hoehle_kristall2"
 pos = [29.743, -0.385, 4.249]
@@ -237,7 +237,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall3"
 model = "hoehle_kristall0"
 pos = [-24.852, -0.425, -17.244]
@@ -247,7 +247,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall4"
 model = "hoehle_kristall1"
 pos = [26.956, -0.384, -16.385]
@@ -257,7 +257,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall5"
 model = "hoehle_kristall2"
 pos = [-10.381, -0.261, -27.533]
@@ -267,7 +267,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall6"
 model = "hoehle_kristall2"
 pos = [10.767, -0.396, -27.814]
@@ -277,7 +277,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall7"
 model = "hoehle_kristall1"
 pos = [-17.824, -0.246, 25.463]
@@ -287,7 +287,7 @@ tags = ["kristall"]
 glow = 1
 light = { pos = [0, 2.6, 0], color = [0.25, 1, 0.62], power = 16, radius = 0.6, range = 16 }
 
-[[entity]]
+[[object]]
 name = "kristall8"
 model = "hoehle_kristall0"
 pos = [17.891, -0.297, 25.346]

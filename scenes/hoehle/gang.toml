@@ -1,13 +1,13 @@
 # Gang zwischen Schlucht und Tempel, von art/gang.py erzeugt: python art/gang.py szene
 
-[[entity]]
+[[object]]
 name = "wassernetz"
 model = "gang_wassernetz"
 pos = [-3.7, 1.3, 126.7]
 rot = [0, 0, 0]
 scale = 0.8
 
-[[entity]]
+[[object]]
 name = "kristall_s1"
 model = "hoehle_kristall2"
 pos = [-20.514, 1.686, 96.954]
@@ -17,7 +17,7 @@ tags = ["gangkristall"]
 glow = 1
 light = { pos = [0, 0.8, 0], color = [0.25, 1, 0.62], power = 4.5, radius = 0.22, range = 9 }
 
-[[entity]]
+[[object]]
 name = "kristall_s2"
 model = "hoehle_kristall2"
 pos = [-4.874, -0.277, 70.975]
@@ -27,7 +27,7 @@ tags = ["gangkristall"]
 glow = 1
 light = { pos = [0, 0.8, 0], color = [0.25, 1, 0.62], power = 3, radius = 0.22, range = 9 }
 
-[[entity]]
+[[object]]
 name = "kristall_s3"
 model = "hoehle_kristall1"
 pos = [6.41, -0.013, 58.798]
@@ -37,7 +37,7 @@ tags = ["gangkristall"]
 glow = 1
 light = { pos = [0, 0.8, 0], color = [0.25, 1, 0.62], power = 3.5, radius = 0.22, range = 9 }
 
-[[entity]]
+[[object]]
 name = "kristall_s4"
 model = "hoehle_kristall0"
 pos = [-2.614, 2.502, 42.842]

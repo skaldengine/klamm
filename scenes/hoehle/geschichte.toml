@@ -1,5 +1,5 @@
 # Was am Weg durch den Berg liegt: elf Brote vor dem Bild im Schrein, das Schwert des Jüngsten vor der Treppe.
-[[entity]]
+[[object]]
 name = "bord"
 model = "geschichte_bord"
 pos = [10.645, -0.62, 66.668]
@@ -20,7 +20,7 @@ geschichte_laib_alt2 11.062 -0.375 66.130 145.1 0 0 0.920
 geschichte_laib_alt0 11.217 -0.375 65.942 317.0 0 0 0.998
 geschichte_laib_alt1 11.339 -0.375 65.755 144.6 0 0 0.957
 """
-[[entity]]
+[[object]]
 name = "klinge"
 model = "sword"
 pos = [-5.55, 0.05, 38.45]

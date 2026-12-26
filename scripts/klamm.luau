@@ -13,7 +13,7 @@ local gang, rudel, dialogue = require("gang"), require("klamm/rudel"), require("
 local h, s, film
 
 local function anfang()
-    h = held.neu(world:find("held"))
+    h = held.neu(world:find("hero"))
     s = strecke.neu("werte/weg", h.e, { von = O.von, rand = 0.3 })
     P.h, P.s = h, s
     gang.start(s, "klamm")
@@ -56,7 +56,7 @@ function spiel() return P end
 _G.film = function()
     film = true
     A.sperre = true
-    for _, n in { "held", "held_waffe" } do
+    for _, n in { "hero", "hero_weapon" } do
         local e = world:find(n)
         if e then e.visible = false end
     end

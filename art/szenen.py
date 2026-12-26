@@ -38,7 +38,7 @@ def tabellen(spiel, name, art):
 
 
 def zeilen(ort):
-    """Ein [[place]] als einzelne [[entity]]"""
+    """Ein [[place]] als einzelne [[object]]"""
     kopf = {k: v for k, v in ort.items() if k not in ("columns", "rows")}
     spalten = ort.get("columns", SPALTEN).split()
     for z in ort.get("rows", "").splitlines():
@@ -59,7 +59,7 @@ def zeilen(ort):
 
 def dinge(spiel, name):
     """Alle einzelnen Dinge einer Szene, auch die aus [[place]]. Prefabs nicht."""
-    yield from tabellen(spiel, name, "entity")
+    yield from tabellen(spiel, name, "object")
     for ort in tabellen(spiel, name, "place"):
         yield from zeilen(ort)
 

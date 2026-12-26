@@ -1,34 +1,34 @@
-[[entity]]
+[[object]]
 pos = [-4.35, 2.6, 23.8]
 rot = [0, 0, 0]
 collider = { shape = "box", size = [0.45, 2.5, 3.6] }
 tags = ["huelle"]
 
-[[entity]]
+[[object]]
 pos = [4.35, 2.6, 23.8]
 rot = [0, 0, 0]
 collider = { shape = "box", size = [0.45, 2.5, 3.6] }
 tags = ["huelle"]
 
-[[entity]]
+[[object]]
 pos = [-3.35, 1.4, -24.8]
 rot = [0, 0, 0]
 collider = { shape = "box", size = [0.35, 1.4, 4.4] }
 tags = ["huelle"]
 
-[[entity]]
+[[object]]
 pos = [3.35, 1.4, -24.8]
 rot = [0, 0, 0]
 collider = { shape = "box", size = [0.35, 1.4, 4.4] }
 tags = ["huelle"]
 
-[[entity]]
+[[object]]
 pos = [-4.5, 8, 27.4]
 rot = [0, 0, 0]
 collider = { shape = "box", size = [1.2, 5, 1.4] }
 tags = ["huelle"]
 
-[[entity]]
+[[object]]
 pos = [4.5, 8, 27.4]
 rot = [0, 0, 0]
 collider = { shape = "box", size = [1.2, 5, 1.4] }

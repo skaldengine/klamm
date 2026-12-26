@@ -1,9 +1,9 @@
-[[entity]]
+[[object]]
 pos = [-29.091, 2.2, -4.917]
 light = { pos = [0, 0, 0], color = [1, 0.47, 0.15], power = 60, radius = 0.8, range = 30, flicker = 0.06 }
 tags = ["lampenlicht"]
 
-[[entity]]
+[[object]]
 pos = [30.086, 2.2, -4.946]
 light = { pos = [0, 0, 0], color = [1, 0.47, 0.15], power = 60, radius = 0.8, range = 30, flicker = 0.06 }
 tags = ["lampenlicht"]

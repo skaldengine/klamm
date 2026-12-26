@@ -1,10 +1,10 @@
-[[entity]]
+[[object]]
 model = "gang_zeichen_naht"
 pos = [0, 0, 0]
 tags = ["gang"]
 rt = false
 
-[[entity]]
+[[object]]
 model = "gang_zeichen_innen"
 pos = [0, 0, 0]
 tags = ["gang"]

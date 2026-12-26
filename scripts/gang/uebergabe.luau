@@ -26,7 +26,7 @@ function U.hinueber(h)
     store.klamm = { ort = "hoehle", tor = store.klamm and store.klamm.tor }
     world:load("hoehle", {
         shift = v3(v[1], v[2], v[3]),
-        carry = { "held" },
+        carry = { "hero" },
         data = {
             held = nimm(h, HELD),
             leben = h.f.leben,

@@ -156,7 +156,7 @@ def karstnadeln(r, T):
                 yaw = float((-90 - np.degrees(a) + r.uniform(-9, 9)) % 360)
                 rot = [yaw, float(r.uniform(-9, -3)), float(r.choice([0, 0, 180]) + r.uniform(-7, 7))]
                 T.append(
-                    f'[[entity]]\nmodel = "mountainside"\npos = {f(ort)}\nrot = {f(rot)}\n'
+                    f'[[object]]\nmodel = "mountainside"\npos = {f(ort)}\nrot = {f(rot)}\n'
                     f"scale = {k * r.uniform(0.95, 1.2):.2f}\ntint = [0.62, 0.70, 0.66, 1.0]\n"
                 )
             u += h * 0.80
