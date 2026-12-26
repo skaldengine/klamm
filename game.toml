@@ -9,7 +9,7 @@ language = "de"
 languages = ["de", "en"]
 
 [save]
-version = 2
+version = 1
 autos = 2
 
 [build]
