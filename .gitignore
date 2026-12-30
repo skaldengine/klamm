@@ -1,5 +1,7 @@
 # Too large for Git, see README.md
-/models/
+/models/*
+# Newer than the archives of art/assets.toml
+!/models/loch5.skraw
 /textures/
 /sounds/
 /skies/

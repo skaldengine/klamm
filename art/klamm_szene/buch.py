@@ -100,6 +100,45 @@ rt = false
 """
 
 
+FEIN = 0.12  # so klein werden die Dreiecke am Rand des Lochs, in Metern
+RAND = 0.03  # so weit bleiben sie vor der Wand des Gangs
+PROBE = np.array([(i / 6, j / 6, (6 - i - j) / 6) for i in range(7) for j in range(7 - i)])
+
+
+def tiefe(q):
+    """Abstand zum Hohlraum des Gangs, < 0 ist innen. Außerhalb seiner Umgebung 9"""
+    s, u, _ = lage(q[:, 0], q[:, 2])
+    d, nah = np.full(len(q), 9.0), (s > -0.6) & (np.abs(u) < 8) & (q[:, 1] < 16)
+    if nah.any():
+        d[nah] = kammer(q[nah].astype("f4"))[0]
+    return d
+
+
+def stutze(E, T, M, welt):
+    """Große Dreiecke, deren Mitte draußen liegt, können trotzdem in den Gang ragen: Sie werden geviertelt, bis nur noch
+    der Teil fehlt, der stört. E: Ecken mit allen Werten, die Lage zuerst. welt: Lage im Modell -> Lage im Gang"""
+    fertig, stoff = [T], [M]
+    while len(T):
+        q = welt(E[:, :3])[T]
+        gross = np.linalg.norm(q - q.mean(1, keepdims=True), axis=2).max(1)
+        nah = np.where(tiefe(q.mean(1)) < gross + 0.5)[0]
+        p = np.einsum("bk,tkc->tbc", PROBE, q[nah]).reshape(-1, 3)
+        faul = nah[tiefe(p).reshape(len(nah), -1).min(1) < RAND]
+        bleibt = np.ones(len(T), bool)
+        bleibt[faul] = False
+        fertig[-1], stoff[-1] = T[bleibt], M[bleibt]
+        teilen = faul[gross[faul] > FEIN]
+        a, b, c = T[teilen].T
+        n, k = len(teilen), len(E)
+        E = np.concatenate([E, (E[a] + E[b]) / 2, (E[b] + E[c]) / 2, (E[c] + E[a]) / 2])
+        ab, bc, ca = (np.arange(k + i * n, k + i * n + n) for i in range(3))
+        T = np.concatenate([np.stack(v, 1) for v in ((a, ab, ca), (ab, b, bc), (ca, bc, c), (ab, bc, ca))])
+        M = np.tile(M[teilen], 4)
+        fertig.append(T)
+        stoff.append(M)
+    return E, np.concatenate(fertig), np.concatenate(stoff)
+
+
 # So viele Einträge der alten Grotte standen einmal davor. Ohne sie wüchse das ganze Tal anders
 SAAT = 40
 
@@ -120,18 +159,20 @@ class Buch:
         Ry = np.array([[np.cos(a), 0, np.sin(a)], [0, 1, 0], [-np.sin(a), 0, np.cos(a)]])
         Rx = np.array([[1, 0, 0], [0, np.cos(b), -np.sin(b)], [0, np.sin(b), np.cos(b)]])
         Rz = np.array([[np.cos(c), -np.sin(c), 0], [np.sin(c), np.cos(c), 0], [0, 0, 1]])
-        mi = P[Tr].mean(1) * scale @ (Ry @ Rx @ Rz).T + np.array(pos, float)
-        q = (mi + VERSATZ).astype("f4")
-        s, u, _ = lage(q[:, 0], q[:, 2])
-        weg = (s > -0.6) & (np.abs(u) < 8) & (q[:, 1] < 16)
-        weg[weg] = kammer(q[weg])[0] < 0.12
+
+        def welt(p):
+            return p * scale @ (Ry @ Rx @ Rz).T + np.array(pos, float) + VERSATZ
+
+        weg = tiefe(welt(P[Tr].mean(1))) < 0.12
         if not weg.any():
             return model
         name = f"loch{len(self.geschnitten)}"
         self.geschnitten[name] = model
+        E, T, M = stutze(np.concatenate([P, N, U, C], 1), Tr[~weg], M[~weg], welt)
+        P, N, U, C = np.split(E, np.cumsum([3, 3, U.shape[1]]), 1)
         teile = []
         for j, mat in enumerate(mats):
-            t = Tr[(M == j) & ~weg]
+            t = T[M == j]
             if len(t):
                 v, i = np.unique(t, return_inverse=True)
                 teile.append(Part(mat, P[v], N[v], i.reshape(-1, 3), U[v], C[v]))
